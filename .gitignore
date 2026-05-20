@@ -1,0 +1,8 @@
+# Ignore compiled Python byte code
+__pycache__/
+*.pyc
+
+# Ignore local logs and output data
+jig_test_result.txt
+
+# Keep your .hex binaries and .ino files tracked!
